@@ -2,7 +2,7 @@
 
 An Agent Skill for Claude that carries research-integrity practice into the written deliverable when an analysis, or the way it is reported, is changed after the results were seen.
 
-> **Status: release 1.0.0, skill text 0.7.0.** The two numbers differ on purpose: the skill's own version line was frozen with its text, and the release number is the package's.
+> **Status: release 1.0.1, skill text 0.7.0.** The two numbers differ on purpose: the skill's own version line was frozen with its text, and the release number is the package's.
 
 ## What it does
 
@@ -30,13 +30,7 @@ Many statistics skills tell a model how to run an analysis: which test, which mo
 
 One copy of the skill, `skills/research-integrity-statistics/`, serves every route.
 
-1. **Claude.ai or Cowork (upload).** Get the zip, then upload it under Settings > Skills > Upload skill. The zip is attached to each GitHub release, or you can build it:
-
-   ```
-   python scripts/package_skill.py --write
-   ```
-
-   This writes `dist/research-integrity-statistics.zip`. Without `--write` the script only checks the skill and lists what the zip would hold.
+1. **Claude.ai or Cowork (upload).** Get `research-integrity-statistics.zip` from the GitHub releases page, then upload it under Settings > Skills > Upload skill.
 
 2. **Claude Code, by name (marketplace).** This repository is also a one-plugin marketplace:
 
@@ -74,7 +68,7 @@ In one development scenario, in which the analyst asked for a change after seein
 
 **Disclaimer.** This software is provided "as is", without warranty of any kind. It offers wording and prompts to an AI model; it does not check the correctness of any analysis and does not replace statistical, scientific or ethical review. See [DISCLAIMER.md](DISCLAIMER.md).
 
-**License.** Copyright 2026 Carlos Siordia. Licensed under the Apache License, Version 2.0 (the "License"); you may not use this software except in compliance with the License. You may obtain a copy of the License in [LICENSE](LICENSE) or at http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+**License.** Copyright 2026 Carlos Siordia. Licensed under the Apache License, Version 2.0 (the "License"); you may not use this software except in compliance with the License. You may obtain a copy of the License in [LICENSE.txt](LICENSE.txt) or at http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
 **Privacy.** Use the skill with non-sensitive data only: whatever you share in a conversation goes to the Claude service under your own account's terms. The skill itself sends nothing anywhere.
 
@@ -82,4 +76,4 @@ In one development scenario, in which the analyst asked for a change after seein
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+Siordia, Carlos. *rigor: research-integrity-statistics, an Agent Skill for Claude*. Version 1.0.1. https://github.com/KarlozSiordia/rigor
