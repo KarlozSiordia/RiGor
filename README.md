@@ -2,7 +2,7 @@
 
 An Agent Skill for Claude that carries research-integrity practice into the written deliverable when an analysis, or the way it is reported, is changed after the results were seen.
 
-> **Status: release 1.0.1, skill text 0.7.0.** The two numbers differ on purpose: the skill's own version line was frozen with its text, and the release number is the package's.
+> **Status: release 1.0.2, skill text 0.7.0.** The two numbers differ on purpose: the skill's own version line was frozen with its text, and the release number is the package's.
 
 ## What it does
 
@@ -76,4 +76,4 @@ In one development scenario, in which the analyst asked for a change after seein
 
 ## Citation
 
-Siordia, Carlos. *rigor: research-integrity-statistics, an Agent Skill for Claude*. Version 1.0.1. https://github.com/KarlozSiordia/rigor
+Siordia, Carlos. *rigor: research-integrity-statistics, an Agent Skill for Claude*. Version 1.0.2. https://github.com/KarlozSiordia/rigor

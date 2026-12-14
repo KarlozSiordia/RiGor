@@ -13,7 +13,6 @@ Only release 1.0.x is supported.
 The project contains:
 
 - `skills/research-integrity-statistics/SKILL.md`: instruction text for an AI model;
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: two JSON manifests that let Claude Code install the plugin;
-- `.claude-plugin/icon.png`: the plugin's icon.
+- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: two JSON manifests that let Claude Code install the plugin.
 
 It runs no service, makes no network calls and collects no data. A problem in Claude or Claude Code themselves is outside this project.
